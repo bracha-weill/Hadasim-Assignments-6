@@ -1,0 +1,10 @@
+-------------------------------------------------------------------------------
+Test set: calculator.CalcTest
+-------------------------------------------------------------------------------
+Tests run: 7, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.083 s <<< FAILURE! -- in calculator.CalcTest
+calculator.CalcTest.testDivision -- Time elapsed: 0.008 s <<< ERROR!
+java.lang.ArithmeticException: Cannot divide by zero
+	at calculator.ValidInput.divByZero(ValidInput.java:13)
+	at calculator.Calculator.calculate(Calculator.java:15)
+	at calculator.CalcTest.testDivision(CalcTest.java:34)
+
